@@ -12,6 +12,7 @@ or
 
 Where N is the number of Gigabytes you want to allocate for the program. We highly suggest to use at least 4Gb of ram for the program to function properly on big images (4K and over). 
 
+### Please visit our Github Repository (https://github.com/Gobbees/BarlugoFX)
 
 Have fun using it!
 
